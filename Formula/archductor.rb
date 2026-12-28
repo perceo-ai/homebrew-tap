@@ -1,8 +1,8 @@
 class Archductor < Formula
   desc "Parallel coding-agent workflow tool built around Git worktrees"
   homepage "https://github.com/perceo-ai/conductor-arch"
-  url "https://github.com/perceo-ai/conductor-arch/archive/refs/tags/v1.1.1.tar.gz"
-  sha256 "de5188508d7b3f7920fa26541f5e2efa8e9e37aeeb777e7ee4bb9cd130287f64"
+  url "https://github.com/perceo-ai/conductor-arch/archive/refs/tags/v1.1.2.tar.gz"
+  sha256 "bd0491c18e075b2d2a9a3327b876515f51089933c6103d3196a4f6ec5b762f9f"
   license "Apache-2.0"
 
   depends_on "pkgconf" => :build
